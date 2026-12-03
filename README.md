@@ -14,6 +14,7 @@ Algoritma Kalkulator Bank Sampah
 2.	Deklarasikan variabel pilihan, jenis sampah, berat sampah, tarif, hasil setoran, dan saldo tabungan.
 3.	Tetapkan saldo awal sebesar Rp0.
 4.	Tampilkan menu utama yang terdiri dari:
+   
     a.	Tambah tabungan.
   	
     b.	Lihat saldo.
@@ -21,7 +22,7 @@ Algoritma Kalkulator Bank Sampah
     c.	Lihat daftar harga sampah.
   	
     d.	Keluar.
-5.	Masukkan pilihan menu.
+6.	Masukkan pilihan menu.
 7.	Jika memilih menu 1, tampilkan pilihan jenis sampah, yaitu plastik, kertas, dan logam.
 8.	Masukkan jenis sampah yang akan disetorkan.
 9.	Tentukan harga sampah berdasarkan jenisnya:
