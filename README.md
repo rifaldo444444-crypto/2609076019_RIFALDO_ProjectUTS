@@ -15,28 +15,34 @@ Algoritma Kalkulator Bank Sampah
 3.	Tetapkan saldo awal sebesar Rp0.
 4.	Tampilkan menu utama yang terdiri dari:
     a.	Tambah tabungan.
+  	
     b.	Lihat saldo.
+  	
     c.	Lihat daftar harga sampah.
+  	
     d.	Keluar.
 5.	Masukkan pilihan menu.
-6.	Jika memilih menu 1, tampilkan pilihan jenis sampah, yaitu plastik, kertas, dan logam.
-7.	Masukkan jenis sampah yang akan disetorkan.
-8.	Tentukan harga sampah berdasarkan jenisnya:
+7.	Jika memilih menu 1, tampilkan pilihan jenis sampah, yaitu plastik, kertas, dan logam.
+8.	Masukkan jenis sampah yang akan disetorkan.
+9.	Tentukan harga sampah berdasarkan jenisnya:
+    
     a.	Plastik sebesar Rp2.000/kg.
+  	
     b.	Kertas sebesar Rp1.500/kg.
+  	
     c.	Logam sebesar Rp5.000/kg.
-9.	Jika jenis sampah tidak sesuai dengan pilihan, tampilkan pesan kesalahan dan kembali ke menu utama.
-10.	Jika jenis sampah valid, masukkan berat sampah dalam kilogram.
-11.	Jika berat sampah kurang dari atau sama dengan nol, tampilkan pesan kesalahan dan kembali ke menu utama.
-12.	Jika berat sampah valid, hitung nilai setoran dengan mengalikan berat sampah dengan tarif per kilogram.
-13.	Tambahkan nilai setoran ke saldo tabungan.
-14.	Tampilkan nilai setoran dan saldo tabungan terbaru.
-15.	Jika memilih menu 2, tampilkan jumlah saldo tabungan.
-16.	Jika memilih menu 3, tampilkan daftar harga setiap jenis sampah.
-17.	Jika memilih menu 4, tampilkan pesan bahwa program telah selesai.
-18.	Jika pilihan menu tidak sesuai, tampilkan pesan kesalahan.
-19.	Ulangi proses dari menu utama selama pilihan bukan 4.
-20.	Selesai.
+11.	Jika jenis sampah tidak sesuai dengan pilihan, tampilkan pesan kesalahan dan kembali ke menu utama.
+12.	Jika jenis sampah valid, masukkan berat sampah dalam kilogram.
+13.	Jika berat sampah kurang dari atau sama dengan nol, tampilkan pesan kesalahan dan kembali ke menu utama.
+14.	Jika berat sampah valid, hitung nilai setoran dengan mengalikan berat sampah dengan tarif per kilogram.
+15.	Tambahkan nilai setoran ke saldo tabungan.
+16.	Tampilkan nilai setoran dan saldo tabungan terbaru.
+17.	Jika memilih menu 2, tampilkan jumlah saldo tabungan.
+18.	Jika memilih menu 3, tampilkan daftar harga setiap jenis sampah.
+19.	Jika memilih menu 4, tampilkan pesan bahwa program telah selesai.
+20.	Jika pilihan menu tidak sesuai, tampilkan pesan kesalahan.
+21.	Ulangi proses dari menu utama selama pilihan bukan 4.
+22.	Selesai.
 
 FLOWCHART
 
